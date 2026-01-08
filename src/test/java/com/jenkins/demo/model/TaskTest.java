@@ -107,7 +107,7 @@ class TaskTest {
         // Assert
         assertTrue(result.contains("id=1"));
         assertTrue(result.contains("title='Test Task'"));
-        assertTrue(result.contains("priority=HIGH"));
+        assertTrue(result.contains("priority=High")); // Priority.toString() returns displayName
         assertTrue(result.contains("completed=false"));
     }
     
